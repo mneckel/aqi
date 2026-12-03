@@ -22,4 +22,4 @@ HiLetgo BME680 Digital Temperature Humidity Sensor Module(Temperature/Humidity/P
 * micropython - a full Python compiler and runtime that runs on the bare-metal.
 
  
- ![Schematic](./images/screenshot.png)
+ ![Schematic](./images/drawing.png)
